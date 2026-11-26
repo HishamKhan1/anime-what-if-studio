@@ -1,0 +1,15 @@
+# Bundled runtime and build output
+runtime/
+__pycache__/
+*.pyc
+*.exe
+
+# Episode projects (generated story, artwork, audio, renders)
+Pilot/
+*.mp4
+*.wav
+*.mp3
+
+# Secrets and backups
+.env
+*.bak

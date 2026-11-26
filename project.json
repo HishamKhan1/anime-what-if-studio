@@ -1,0 +1,20 @@
+{
+  "anime": "Naruto",
+  "title": "What If Naruto Was Born With the Ten-Tails?",
+  "premise": "An alternate timeline in which newborn Naruto becomes the vessel of the Ten-Tails rather than the Nine-Tails. Establish an internally coherent divergence from canon, including why Minato and Kushina are involved and how the Ten-Tails could exist at that point. Do not present the divergence as canon.",
+  "minutes": 60,
+  "words_per_minute": 140,
+  "chapters": 10,
+  "scenes_per_chapter": 48,
+  "text_model": "gpt-5-mini",
+  "image_model": "gpt-image-1.5",
+  "image_quality": "medium",
+  "image_size": "1536x1024",
+  "voice_id": "",
+  "tts_model": "eleven_v4",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "style": "Original cinematic 2D anime illustration, expressive faces, clean linework, cel shading, widescreen-safe composition, clear full-body action and spatial geography. No text, logos, subtitles or watermarks. No screenshot or copied panels.",
+  "narration_style": "Engaging, naturally spoken alternate-history anime storytelling. Explain cause and effect, character motivations, power limitations, meaningful consequences and plot twists. Include occasional natural dialogue and humor, no meta commentary, no stage directions. Avoid repetitive cliffhangers."
+}
